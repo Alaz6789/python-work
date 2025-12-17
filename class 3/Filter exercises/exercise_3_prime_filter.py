@@ -25,3 +25,19 @@ def is_prime(n):
 nums = list(range(2,30))
 primes = filter(is_prime(nums))
 print(primes)
+
+listOfNumbers = [10,17,35,56,78,89]
+import math
+# 17
+def isPrime(num):
+    isNumPrime = True # initially I am assumingg that num is prime
+    for x in range(2,int(math.sqrt(num))):
+        rem = num %x
+        if rem == 0:
+            isNumPrime = False
+            break
+    return isNumPrime
+
+primeNumbers = list(filter(isPrime,listOfNumbers))
+
+print(primeNumbers)

@@ -18,11 +18,11 @@ class Cat(Animal):
     def meow(self):
         print("Cat is meowing!")
 
-Doug = Dog()
-Elsa = Cat()
+doug = Dog()
+elsa = Cat()
 
-Doug.eat()
-Elsa.eat()
+doug.eat()
+elsa.eat()
 
-Doug.bark()
-Elsa.meow()
+doug.bark()
+elsa.meow()

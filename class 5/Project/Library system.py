@@ -31,3 +31,10 @@ class Audiobook(Book):
     def play_sample(self):
         print(f"The book {self.title} by {self.author} is sample playing")
 
+Book_Library = Library()
+while True:
+    print("\n1. Add Book\n2. Add Ebook\n3. Add Audiobook\n4. Remove Task\n5. View Tasks\n6. Finish")
+    choice = input("Enter choice : ")
+
+    if choice == 1:
+        book = input("Book added: ")
