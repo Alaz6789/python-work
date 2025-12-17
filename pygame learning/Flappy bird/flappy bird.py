@@ -52,3 +52,5 @@ while runningstatus:
     pygame.display.update()
 
 pygame.quit()
+
+njfnjfnvjfnvjfvnjfvnfjvnfmvnfvjfnjfnvjfnjfnfjbkmdrbjiotjibrijonjrntisotnjnijtd
